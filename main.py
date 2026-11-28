@@ -1,4 +1,5 @@
 import os
+
 import psycopg2
 from flask import Flask, jsonify
 
@@ -13,7 +14,7 @@ def check_db():
         conn = psycopg2.connect(db_url)
         conn.close()
         return "connected"
-    except Exception as e:
+    except psycopg2.Error as e:
         return f"error: {e}"
 
 
