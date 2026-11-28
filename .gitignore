@@ -1,4 +1,20 @@
+# Environments & secrets
 .env
-*.log
-secrets/
-node_modules/
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS & editors
+.DS_Store
+*.swp
+*.swo
